@@ -1,20 +1,20 @@
 {
-  "name": "inspect2",
-  "package": "inspect2",
-  "version": "1.0.0",
-  "title": "مكتبة inspect2 — مكتبة inspect2 للغة APL للغة APL",
-  "description": "مكتبة inspect2 للغة APL. كلمات عربية للغة APL تلف حزمة inspect2.",
-  "entry": "inspect2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "inspect2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "inspect2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-inspect2"
+ "name": "inspect2",
+ "package": "inspect2",
+ "version": "1.0.0",
+ "title": "مكتبة inspect2 للغة APL",
+ "description": "مكتبة inspect2 للغة APL. كلمات عربية للغة APL تلف حزمة inspect2.",
+ "entry": "inspect2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "inspect2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "inspect2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-inspect2"
 }
