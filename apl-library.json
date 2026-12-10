@@ -3,7 +3,7 @@
  "package": "inspect2",
  "version": "1.0.0",
  "title": "مكتبة inspect2 للغة APL",
- "description": "مكتبة inspect2 للغة APL. كلمات عربية للغة APL تلف حزمة inspect2.",
+ "description": "فحص كائنات بايثون في الإصدارات القديمة بأسماء عربية: توصيف الوسائط والسمات.",
  "entry": "inspect2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
